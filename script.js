@@ -1,3 +1,4 @@
+alert("loaded");
 const questions = [
   {
     question: "What is phishing?",
